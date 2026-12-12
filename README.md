@@ -6,13 +6,13 @@ A data analytics project focused on analyzing university placement performance, 
 ##  Dashboard Preview
 
 ### 1. Placement Overview
-![Placement Overview](placement_overview.png)
+![Placement Overview](placement_overview(2).png)
 
 ### 2. Student Performance
-![Student Performance](student_performance.png)
+![Student Performance](student_performance(2).png)
 
 ### 3. Trends & Companies
-![Trends & Companies](trends_companies.png)
+![Trends & Companies](trends_companies(2).png)
 
 ##  Project Objectives
 
